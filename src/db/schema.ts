@@ -191,10 +191,10 @@ function seedDemoData(db: Database.Database) {
   `);
 
   const projectData = [
-    { id: "proj_1", name: "openclaw-dashboard", path: "/Users/haochen/openclaw-dashboard", desc: "OpenClaw 操作系统级仪表盘", lang: "TypeScript", fw: "Next.js" },
-    { id: "proj_2", name: "my-website", path: "/Users/haochen/my-website", desc: "个人网站项目", lang: "TypeScript", fw: "React" },
-    { id: "proj_3", name: "api-server", path: "/Users/haochen/api-server", desc: "后端 API 服务", lang: "TypeScript", fw: "Express" },
-    { id: "proj_4", name: "mobile-app", path: "/Users/haochen/mobile-app", desc: "移动端应用", lang: "TypeScript", fw: "React Native" },
+    { id: "proj_1", name: "openclaw-dashboard", path: "/Users/demo/openclaw-dashboard", desc: "OpenClaw 操作系统级仪表盘", lang: "TypeScript", fw: "Next.js" },
+    { id: "proj_2", name: "my-website", path: "/Users/demo/my-website", desc: "个人网站项目", lang: "TypeScript", fw: "React" },
+    { id: "proj_3", name: "api-server", path: "/Users/demo/api-server", desc: "后端 API 服务", lang: "TypeScript", fw: "Express" },
+    { id: "proj_4", name: "mobile-app", path: "/Users/demo/mobile-app", desc: "移动端应用", lang: "TypeScript", fw: "React Native" },
   ];
 
   projectData.forEach((p) => {
@@ -227,10 +227,10 @@ function seedDemoData(db: Database.Database) {
   `);
 
   const sessionData = [
-    { id: "sess_active_1", project: "openclaw-dashboard", path: "/Users/haochen/openclaw-dashboard", provider: "anthropic", model: "claude-sonnet-4-20250514", status: "streaming", tokens: 45000, cost: 8.5, msgs: 12 },
-    { id: "sess_active_2", project: "api-server", path: "/Users/haochen/api-server", provider: "openai", model: "gpt-4o", status: "idle", tokens: 23000, cost: 4.2, msgs: 8 },
-    { id: "sess_active_3", project: "my-website", path: "/Users/haochen/my-website", provider: "anthropic", model: "claude-opus-4-5", status: "tool_executing", tokens: 67000, cost: 15.3, msgs: 20 },
-    { id: "sess_done_1", project: "mobile-app", path: "/Users/haochen/mobile-app", provider: "google", model: "gemini-2.5-pro", status: "completed", tokens: 12000, cost: 1.8, msgs: 5 },
+    { id: "sess_active_1", project: "openclaw-dashboard", path: "/Users/demo/openclaw-dashboard", provider: "anthropic", model: "claude-sonnet-4-20250514", status: "streaming", tokens: 45000, cost: 8.5, msgs: 12 },
+    { id: "sess_active_2", project: "api-server", path: "/Users/demo/api-server", provider: "openai", model: "gpt-4o", status: "idle", tokens: 23000, cost: 4.2, msgs: 8 },
+    { id: "sess_active_3", project: "my-website", path: "/Users/demo/my-website", provider: "anthropic", model: "claude-opus-4-5", status: "tool_executing", tokens: 67000, cost: 15.3, msgs: 20 },
+    { id: "sess_done_1", project: "mobile-app", path: "/Users/demo/mobile-app", provider: "google", model: "gemini-2.5-pro", status: "completed", tokens: 12000, cost: 1.8, msgs: 5 },
   ];
 
   sessionData.forEach((s) => {

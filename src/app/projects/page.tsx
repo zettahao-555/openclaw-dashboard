@@ -149,7 +149,7 @@ export default function ProjectsPage() {
                 <div className="space-y-4">
                   {[
                     { key: "name", label: "项目名称", placeholder: "my-project" },
-                    { key: "path", label: "项目路径", placeholder: "/Users/haochen/my-project" },
+                    { key: "path", label: "项目路径", placeholder: "/Users/demo/my-project" },
                     { key: "description", label: "描述", placeholder: "项目描述..." },
                     { key: "source_url", label: "Git URL (可选)", placeholder: "https://github.com/..." },
                     { key: "language", label: "语言", placeholder: "TypeScript" },
